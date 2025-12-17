@@ -1,0 +1,166 @@
+.container {
+    background: #252541;
+    min-height: 100vh;
+    padding: 1.5rem;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card {
+    width: 100%;
+    max-width: 760px;
+    background: #393950;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(214, 192, 138, 0.2);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1.8rem;
+    color: #d6c08a;
+    font-weight: 700;
+}
+
+.section {
+    margin-top: 2rem;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #d6c08a;
+    padding-left: 10px;
+    font-weight: 600;
+}
+
+/* =============================
+   Question List
+============================= */
+
+.questionList {
+    background: #222b45;
+    padding: 14px 18px;
+    border-radius: 12px;
+    list-style: none;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.questionItem {
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.questionItem:last-child {
+    margin-bottom: 0;
+}
+
+/* =============================
+   Profile section
+============================= */
+
+.profileList {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+}
+
+.profileCard {
+    background: #222b45;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(214, 192, 138, 0.25);
+}
+
+.profileCard h3 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+    color: #4ecca3;
+}
+
+/* =============================
+   Result Ranking
+============================= */
+
+.resultRow {
+    background: #2f314d;
+    padding: 1rem;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.1rem;
+}
+
+.pair {
+    font-weight: 600;
+    width: 32%;
+}
+
+/* Gauge Bar */
+.gaugeWrapper {
+    flex: 1;
+    height: 12px;
+    background: #151525;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-right: 8px;
+}
+
+.gauge {
+    height: 100%;
+    transition: width 0.4s ease-out;
+    border-radius: 8px;
+}
+
+/* Score Text */
+.score {
+    width: 50px;
+    text-align: right;
+    font-weight: bold;
+    color: #4ecca3;
+}
+
+/* Retry Button */
+.retryBtn {
+    width: 100%;
+    background: #d6c08a;
+    color: #0f0f1a;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    margin-top: 2rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.retryBtn:hover {
+    opacity: 0.9;
+}
+
+/* Missing Data notice */
+.notice {
+    text-align: center;
+    padding-top: 4rem;
+    font-size: 1.2rem;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

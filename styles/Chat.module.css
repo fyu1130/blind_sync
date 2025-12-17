@@ -1,0 +1,107 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #252541;
+    padding: 1rem;
+    color: white;
+}
+
+/* ★ 中央ポップアップ */
+.card {
+    width: 100%;
+    max-width: 650px;
+    height: 80vh;
+    background: #393950;
+    border-radius: 16px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.35);
+}
+
+/* ここから下は既存スタイルそのまま */
+.chatWindow {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: 1rem;
+}
+
+.botMessage {
+    background: #222b45;
+    padding: 10px 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    max-width: 80%;
+}
+
+.userMessage {
+    background: #4ecca3;
+    padding: 10px 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    align-self: flex-end;
+    max-width: 80%;
+    color: #0f0f1a;
+}
+
+.inputArea {
+    display: flex;
+    gap: 8px;
+    padding: 10px 0;
+}
+
+.inputArea input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.inputArea button {
+    padding: 10px 16px;
+    background: #d6c08a;
+    border: none;
+    color: #0f0f1a;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.6rem;
+}
+
+.progress {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    background: rgba(214,192,138,0.08);
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.preview {
+    width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge {
+    background: rgba(255,255,255,0.06);
+    padding: 6px 8px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+}
+
+.hint { color: rgba(255,255,255,0.45); font-size: 0.9rem }
+
+.disabledBtn {
+    opacity: 0.55;
+    cursor: not-allowed;
+}

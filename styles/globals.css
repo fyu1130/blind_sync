@@ -1,0 +1,23 @@
+/* styles/globals.css */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #1a1a2e;
+  color: white;
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: #ff4081;
+  text-decoration: none;
+}
